@@ -5,3 +5,9 @@
 * Provide upload function
 
 ## 20200525
+
+## 20200528
+* Discussed project development goals
+* Discussed methods of identifying different versions of the same file
+* Provided CKAN API guide
+* Discussed ways to retrieve metadata from files in the cloud
