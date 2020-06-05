@@ -11,3 +11,6 @@
 * Discussed methods of identifying different versions of the same file
 * Provided CKAN API guide
 * Discussed ways to retrieve metadata from files in the cloud
+
+## 20200606
+* Working on data checksum on branch nchc-dev
