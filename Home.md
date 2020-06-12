@@ -14,3 +14,6 @@
 
 ## 20200606
 * Working on data checksum on branch nchc-dev
+
+## 20200611
+* Finished implementing checksum and pushed codes to branch nchc-dev
