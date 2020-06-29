@@ -17,3 +17,7 @@
 
 ## 20200611
 * Finished implementing checksum and pushed codes to branch nchc-dev
+
+## 20200628
+* Refactored code to improve code structure and clarity
+* Project was cloned and pushed to Gitlab
